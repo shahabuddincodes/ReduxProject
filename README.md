@@ -1,16 +1,77 @@
-# React + Vite
+# Redux Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application for practising **Redux state management** and modern frontend development. The project uses Redux Toolkit to organise application state and connects the store to React components through React Redux.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 and React DOM
+- Redux Toolkit and React Redux
+- React Router DOM for client-side navigation
+- Axios for HTTP requests
+- Bootstrap and React Bootstrap for UI styling
+- React Toastify for toast notifications
+- Vite for development and production builds
+- ESLint for code-quality checks
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+Install Node.js and npm. Verify the installation:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+node --version
+npm --version
+```
+
+### Clone the repository
+
+```bash
+git clone https://github.com/shahabuddincodes/ReduxProject.git
+cd ReduxProject
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Vite displays the local development URL in your terminal.
+
+## Available Scripts
+
+- `npm run dev` — start the Vite development server.
+- `npm run build` — create the production build.
+- `npm run preview` — preview the production build locally.
+- `npm run lint` — run ESLint checks.
+
+## Learning Focus
+
+This repository is useful for practising:
+
+- Creating and configuring a Redux Toolkit store.
+- Connecting React components to a central store.
+- Managing state with slices and actions.
+- Organising UI code into reusable components.
+- Working with API requests and frontend dependencies.
+
+The exact features and current implementation should be verified in the source code before extending the application.
+
+## Development Workflow
+
+1. Create a focused feature branch.
+2. Make a small, testable change.
+3. Run `npm run lint` and `npm run build`.
+4. Review the changes before committing.
+5. Use a clear commit message describing the change.
+
+## Author
+
+**Shahab Uddin** — [GitHub profile](https://github.com/shahabuddincodes).
