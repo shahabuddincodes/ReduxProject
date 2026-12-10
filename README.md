@@ -75,3 +75,17 @@ The exact features and current implementation should be verified in the source c
 ## Author
 
 **Shahab Uddin** — [GitHub profile](https://github.com/shahabuddincodes).
+
+## State Management Practice
+
+When adding a state feature, keep related state and reducers together in a slice. Use selectors to read state and dispatch actions from event handlers. Avoid duplicating values in local component state when they are already managed globally.
+
+For asynchronous work, keep request, success, and failure states explicit. Handle rejected requests in the UI and avoid exposing private API credentials in browser code.
+
+## Suggested Next Steps
+
+- Add focused tests for reducers and important UI flows.
+- Document the purpose of each slice as the application grows.
+- Add accessible labels and keyboard-friendly interactions.
+- Review loading, empty, and error states for API-driven screens.
+
